@@ -338,6 +338,6 @@ It also explores the practical aspects of deploying NLP models through quantizat
 
 ---
 
-**Author:** Your Name
+**Author:** Ayush Pal
 
 **Tools:** Python | TensorFlow | Keras | PyTorch | Hugging Face Transformers | Scikit-learn | Pandas | NumPy
